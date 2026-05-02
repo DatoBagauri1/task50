@@ -1,0 +1,65 @@
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 02, 2026 - 20:06:20
+Django version 5.2.12, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Subject: Password Reset
+From: noreply@example.com
+To: test@example.com
+Date: Sat, 02 May 2026 16:10:31 -0000
+Message-ID: <177773823155.22036.6976129668795672769@Baga.www.tendawifi.com>
+
+Use this link to reset your password: http://example.com/reset/Mw/d7yw1j-f4039b9d09ed415009ba285b9412c3d3/
+-------------------------------------------------------------------------------
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 02, 2026 - 20:12:05
+Django version 5.2.12, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 02, 2026 - 20:13:44
+Django version 5.2.12, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+RESET LINK: http://example.com/reset/Mw/d7yw7p-3b04a19a90ca97fa210ed0a4065bddc9/
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Subject: Password Reset
+From: noreply@example.com
+To: test@example.com
+Date: Sat, 02 May 2026 16:14:13 -0000
+Message-ID: <177773845363.1356.14805982237282129688@Baga.www.tendawifi.com>
+
+Use this link to reset your password: http://example.com/reset/Mw/d7yw7p-3b04a19a90ca97fa210ed0a4065bddc9/
+-------------------------------------------------------------------------------
+RESET LINK: http://example.com/reset/Mw/d7ywa1-2406d4353e7173e0ddaa7ae3aa7d5c7e/
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Subject: Password Reset
+From: noreply@example.com
+To: test@example.com
+Date: Sat, 02 May 2026 16:15:37 -0000
+Message-ID: <177773853782.1356.5230423331987798707@Baga.www.tendawifi.com>
+
+Use this link to reset your password: http://example.com/reset/Mw/d7ywa1-2406d4353e7173e0ddaa7ae3aa7d5c7e/
+-------------------------------------------------------------------------------

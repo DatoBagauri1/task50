@@ -1,0 +1,52 @@
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+Not Found: /api/auth/
+[02/May/2026 20:19:13] "GET /api/auth/ HTTP/1.1" 404 3370
+Not Found: /
+[02/May/2026 20:19:15] "GET / HTTP/1.1" 404 2309
+Method Not Allowed: /api/auth/password-reset/
+[02/May/2026 20:21:02] "GET /api/auth/password-reset/ HTTP/1.1" 405 10453
+RESET LINK: http://example.com/reset/Mw/d7ywj9-e3a519ac4d3c78f8eeeb5a0c39e2bdd7/
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Subject: Password Reset
+From: noreply@example.com
+To: test@example.com
+Date: Sat, 02 May 2026 16:21:09 -0000
+Message-ID: <177773886995.14272.8730411254245101338@Baga.www.tendawifi.com>
+
+Use this link to reset your password: http://example.com/reset/Mw/d7ywj9-e3a519ac4d3c78f8eeeb5a0c39e2bdd7/
+-------------------------------------------------------------------------------
+[02/May/2026 20:21:09] "POST /api/auth/password-reset/ HTTP/1.1" 200 10461
+
+
+Password Reset Confirm
+POST /api/auth/password-reset-confirm/
+HTTP 200 OK
+Allow: POST, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "message": "Password reset successful."
+
+
+Date: Sat, 02 May 2026 16:22:59 -0000
+Message-ID: <177773897900.14272.11432741833149841134@Baga.www.tendawifi.com>
+
+Your password reset code is: 051821
+-------------------------------------------------------------------------------
+[02/May/2026 20:22:59] "POST /api/auth/password-reset-otp/ HTTP/1.1" 200 10477
+
+
+Password Reset Otp Confirm
+Password Reset Otp Confirm
+POST /api/auth/password-reset-otp-confirm/
+HTTP 200 OK
+Allow: POST, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "message": "Password reset successful."

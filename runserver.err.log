@@ -1,0 +1,54 @@
+Watching for file changes with StatReloader
+[02/May/2026 20:06:38] "POST /api/auth/password-reset/ HTTP/1.1" 200 73
+[02/May/2026 20:06:38,321] - Broken pipe from ('127.0.0.1', 52443)
+Not Found: /
+[02/May/2026 20:09:30] "GET / HTTP/1.1" 404 2309
+Not Found: /favicon.ico
+[02/May/2026 20:09:31] "GET /favicon.ico HTTP/1.1" 404 2360
+Method Not Allowed: /api/auth/password-reset/
+[02/May/2026 20:09:43] "GET /api/auth/password-reset/ HTTP/1.1" 405 10453
+[02/May/2026 20:09:43] "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+[02/May/2026 20:09:43] "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+[02/May/2026 20:09:43] "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+[02/May/2026 20:09:43] "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+[02/May/2026 20:09:43] "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+[02/May/2026 20:09:43] "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+[02/May/2026 20:09:43] "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+[02/May/2026 20:09:43] "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+[02/May/2026 20:09:43] "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+[02/May/2026 20:09:43] "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+[02/May/2026 20:09:43] "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+[02/May/2026 20:09:43] "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+[02/May/2026 20:10:31] "POST /api/auth/password-reset/ HTTP/1.1" 200 10461
+C:\task50g\config\settings.py changed, reloading.
+Watching for file changes with StatReloader
+C:\task50g\accounts\views.py changed, reloading.
+Watching for file changes with StatReloader
+[02/May/2026 20:14:13] "POST /api/auth/password-reset/ HTTP/1.1" 200 10461
+Method Not Allowed: /api/auth/password-reset/
+[02/May/2026 20:15:30] "GET /api/auth/password-reset/ HTTP/1.1" 405 10453
+[02/May/2026 20:15:37] "POST /api/auth/password-reset/ HTTP/1.1" 200 10461
+Not Found: /
+[02/May/2026 20:16:35] "GET / HTTP/1.1" 404 2309
+Not Found: /api/auth/
+[02/May/2026 20:16:43] "GET /api/auth/ HTTP/1.1" 404 3370
+Method Not Allowed: /api/auth/password-reset/
+[02/May/2026 20:17:16] "GET /api/auth/password-reset/ HTTP/1.1" 405 10453
+Method Not Allowed: /api/auth/password-reset/
+[02/May/2026 20:17:44] "GET /api/auth/password-reset/ HTTP/1.1" 405 10453
+Method Not Allowed: /api/auth/password-reset/
+[02/May/2026 20:17:45] "GET /api/auth/password-reset/ HTTP/1.1" 405 10453
+Method Not Allowed: /api/auth/password-reset/
+[02/May/2026 20:17:46] "GET /api/auth/password-reset/ HTTP/1.1" 405 10453
+Not Found: /api/auth/
+[02/May/2026 20:17:47] "GET /api/auth/ HTTP/1.1" 404 3370
+Not Found: /api/auth/
+[02/May/2026 20:17:53] "GET /api/auth/ HTTP/1.1" 404 3370
+Not Found: /api/auth/
+[02/May/2026 20:17:54] "GET /api/auth/ HTTP/1.1" 404 3370
+Not Found: /api/auth/
+[02/May/2026 20:17:54] "GET /api/auth/ HTTP/1.1" 404 3370
+Not Found: /api/auth/
+[02/May/2026 20:17:54] "GET /api/auth/ HTTP/1.1" 404 3370
+Not Found: /api/auth/
+[02/May/2026 20:17:54] "GET /api/auth/ HTTP/1.1" 404 3370
